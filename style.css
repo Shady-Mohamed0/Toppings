@@ -1,0 +1,27 @@
+.container {
+    text-align: center;
+    display: flex;
+     background: linear-gradient(#4040e2,rgb(39, 123, 219),white);
+    justify-self: center;
+    max-width: 480px;
+    
+}
+.container img{
+    max-width: 333px;
+    
+    animation: move 2s linear infinite;
+}
+@keyframes move {
+    from {
+     transform: translateY(0px);
+    }
+    to {
+    transform: translateY(5px);
+    }
+}
+@media ( max-width:768px) {
+.container{
+     display:grid ;
+     grid-template-columns: 200px 200px 200px;
+}
+}
